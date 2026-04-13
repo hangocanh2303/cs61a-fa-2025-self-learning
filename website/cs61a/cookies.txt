@@ -1,0 +1,14 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+commons.wikimedia.org	TRUE	/	FALSE	1999999999	WMF-Last-Access	29-Dec-2025
+.wikimedia.org	TRUE	/	FALSE	1999999999	GeoIP	VN:HN:Hanoi:21.02:105.85:v4
+commons.wikimedia.org	TRUE	/	FALSE	1999999999	NetworkProbeLimit	0.001
+upload.wikimedia.org	TRUE	/	FALSE	1999999999	WMF-Uniq	tuF8dtZg2SGljpDIchqezgLYAAEBAFvd_MtHgRjxOnUch8x0wdGvSKk2NzD5qM3N
+upload.wikimedia.org	TRUE	/	FALSE	1999999999	SameSite	None
+commons.wikimedia.org	TRUE	/	FALSE	1999999999	WMF-Uniq	3WLSRHp1UXDoaaWiITmWFwLYAAEBAFvdN5c5JpWv1Z0ox-bBuYhwZDh1QIhbE38s
+commons.wikimedia.org	TRUE	/	FALSE	1999999999	CentralAuthAnonTopLevel	1
+commons.wikimedia.org	TRUE	/	FALSE	1999999999	commonswikiSession	ecsth4d7jdbumobme5ioie14u2kiifh5
+commons.wikimedia.org	TRUE	/	FALSE	1999999999	SameSite	None
+commons.wikimedia.org	TRUE	/	FALSE	1999999999	WMF-DP	af8,019,225,428,961,dbc,b0d,21c,da9
+commons.wikimedia.org	TRUE	/	FALSE	1999999999	include_pv	0
+
